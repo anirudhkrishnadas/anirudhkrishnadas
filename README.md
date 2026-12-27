@@ -1,34 +1,46 @@
-<h1 align="center">Hi 👋, I'm Anirudh Krishnadas</h1>
-<h3 align="center">I am a Computational Quantum Chemist from India</h3>
-<img align="right" alt="Coding" width="400" src="http://chemistry.clas.kitasato-u.ac.jp/quantum/ester1/geom/esohw3.gif">
+<img src="./banner.svg" alt="Anirudh Krishnadas, HPC Scientist and AI Consultant at Zuse Institute Berlin" width="100%">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=anirudhkrishnadas&label=Profile%20views&color=0e75b6&style=flat" alt="anirudhkrishnadas" /> </p>
-
-<p align="left"> <a href="https://twitter.com/anirudhkdas" target="blank"><img src="https://img.shields.io/twitter/follow/anirudhkdas?logo=twitter&style=for-the-badge" alt="anirudhkdas" /></a> </p>
-
-- 🔭 I’m currently working on **Graph Neural Network and Potential energy surface Modelling**
-
-- 🌱 I’m currently learning **Julia, Fortran, Rust, Flask**
-
-- 👯 I’m looking to collaborate on **High Performance Computing Projects**
-
-- 🤝 I’m looking for help with **Hadoop, Data Analysis**
-
-- 💬 Ask me about **Quantum Chemistry, Scientific Computing, Bash Scripting**
-
-- 📫 How to reach me **pro.anikic@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/anirudhkdas" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="anirudhkdas" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/anirudhkrishnadas" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="anirudhkrishnadas" height="30" width="40" /></a>
+<p align="center">
+<a href="https://linkedin.com/in/anirudhkrishnadas"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square"></a>
+<a href="mailto:pro.anikic@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-B45309?style=flat-square&logo=gmail&logoColor=white"></a>
+<a href="https://twitter.com/anirudhkdas"><img alt="Twitter" src="https://img.shields.io/badge/Twitter-334155?style=flat-square&logo=x&logoColor=white"></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+<img align="right" alt="Animation of a molecule in thermal motion" width="240" src="./molecule.gif">
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=anirudhkrishnadas&show_icons=true&locale=en&layout=compact" alt="anirudhkrishnadas" /></p>
+### Hi 👋
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=anirudhkrishnadas&show_icons=true&locale=en" alt="anirudhkrishnadas" /></p>
+I combine **machine learning, quantum chemistry and supercomputing** to study molecules and materials, and I help researchers run AI on high-performance computing systems.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=anirudhkrishnadas&" alt="anirudhkrishnadas" /></p>
+- 🔭 Working on **scientific machine learning, GPU acceleration and AI for chemistry** at NHR@ZIB
+- 🎓 **PhD in Physics and Astronomy**, York University, Canada
+- 🤝 Open to **research collaborations** in AI for science and HPC
+
+### Featured work: SQuIRL
+
+An open dataset of computed infrared spectra for **about 134,000 organic molecules**. It extends QM9 with vibrational data, ready for machine learning and free to reuse with credit under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+<a href="https://figshare.com/articles/dataset/SQuIRL_Dataset/30734843"><img alt="Get the dataset" src="https://img.shields.io/badge/Get_the_dataset-0F766E?style=for-the-badge"></a>
+<a href="https://doi.org/10.1038/s41597-026-07240-0"><img alt="Read the paper" src="https://img.shields.io/badge/Read_the_paper-0B3A5B?style=for-the-badge"></a>
+
+### Selected publications (first author)
+
+- [Spectral Quantum Chemistry and Infrared Resonance Library (SQuIRL) for data-driven molecular spectroscopy](https://doi.org/10.1038/s41597-026-07240-0), *Scientific Data*, 2026
+- [Stability of ternary 13-atom icosahedral clusters](https://doi.org/10.1021/acs.jpca.6c02945), *J. Phys. Chem. A*, 2026 (featured on the journal cover)
+- [Geometric features and a neural network classifier for detecting melting-like transitions in clusters](https://doi.org/10.1063/5.0291221), *J. Chem. Phys.*, 2026
+- [Melting transitions in small aluminum clusters simulated with energies approaching DFT accuracy](https://doi.org/10.1021/acs.jctc.5c01261), *J. Chem. Theory Comput.*, 2025
+- [Electron-impact ionization of various benzene derivatives](https://doi.org/10.1088/1402-4896/ad640a), *Phys. Scr.*, 2024
+
+### My path
+
+<img src="./path.svg" alt="Career path: 2020 – 2025, Doctoral research, York University, Canada; 2024, Mitacs Visiting Researcher, Zuse Institute Berlin; 2025 – 2026, Postdoctoral Researcher, AI in chemistry, ZIB; 2026 – now, HPC Scientist, AI Consultant, Zuse Institute Berlin" width="100%">
+
+### Tools
+
+**Languages** &nbsp; <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img alt="Fortran" src="https://img.shields.io/badge/Fortran-734F96?style=flat-square&logo=fortran&logoColor=white"> <img alt="C" src="https://img.shields.io/badge/C-475569?style=flat-square&logo=c&logoColor=white"> <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white"> <img alt="Bash" src="https://img.shields.io/badge/Bash-3F6212?style=flat-square&logo=gnubash&logoColor=white">
+
+**AI** &nbsp; <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-C2410C?style=flat-square&logo=pytorch&logoColor=white"> <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-B45309?style=flat-square&logo=tensorflow&logoColor=white"> <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-0369A1?style=flat-square&logo=scikitlearn&logoColor=white">
+
+**Learning** &nbsp; <img alt="Rust" src="https://img.shields.io/badge/Rust-44403C?style=flat-square&logo=rust&logoColor=white">
+
+<sub>Molecule animation by <a href="https://commons.wikimedia.org/wiki/File:Thermally_Agitated_Molecule.gif">Greg L</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons, background removed.</sub>
